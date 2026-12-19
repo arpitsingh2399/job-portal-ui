@@ -141,8 +141,20 @@ const Footer = () => {
 
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="flex flex-wrap justify-center md:justify-start gap-6 text-sm text-gray-400 mb-6 md:mb-0">
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <a
+                tabIndex={0}
+                aria-describedby="privacy-policy-tooltip"
+                className="group relative hover:text-white focus-visible:text-white transition-colors duration-300 outline-none"
+              >
                 <span className="relative z-10">Privacy Policy</span>
+                <span
+                  id="privacy-policy-tooltip"
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-0 mb-3 w-64 rounded-lg bg-gray-800 px-3 py-2 text-xs leading-relaxed text-gray-200 shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 z-20"
+                >
+                  Your account details, saved jobs and applications are used to
+                  run the site and are stored in your browser.
+                </span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
               <a className="group relative hover:text-white transition-colors duration-300">
