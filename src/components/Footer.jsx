@@ -145,8 +145,20 @@ const Footer = () => {
                 <span className="relative z-10">Privacy Policy</span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
-              <a className="group relative hover:text-white transition-colors duration-300">
+              <a
+                tabIndex={0}
+                aria-describedby="terms-of-service-tooltip"
+                className="group relative hover:text-white focus-visible:text-white transition-colors duration-300 outline-none"
+              >
                 <span className="relative z-10">Terms of Service</span>
+                <span
+                  id="terms-of-service-tooltip"
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-0 mb-3 w-64 rounded-lg bg-gray-800 px-3 py-2 text-xs leading-relaxed text-gray-200 shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 z-20"
+                >
+                  The rules for using JobPortal, including your responsibilities
+                  when searching, applying for or posting jobs.
+                </span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </a>
               <a
