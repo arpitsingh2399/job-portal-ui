@@ -191,9 +191,18 @@ const Footer = () => {
               </a>
               <Link
                 to="/contact"
-                className="group relative hover:text-white transition-colors duration-300"
+                aria-describedby="contact-us-tooltip"
+                className="group relative hover:text-white focus-visible:text-white transition-colors duration-300 outline-none"
               >
                 <span className="relative z-10">Contact Us</span>
+                <span
+                  id="contact-us-tooltip"
+                  role="tooltip"
+                  className="pointer-events-none absolute bottom-full left-0 mb-3 w-64 rounded-lg bg-gray-800 px-3 py-2 text-xs leading-relaxed text-gray-200 shadow-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-visible:opacity-100 z-20"
+                >
+                  Questions or feedback? Reach out to our team and we'll get back
+                  to you as soon as we can.
+                </span>
                 <div className="absolute inset-0 bg-gradient-to-r from-primary-600/20 to-purple-600/20 rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 -inset-2"></div>
               </Link>
             </div>
